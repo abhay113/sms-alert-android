@@ -1,0 +1,6 @@
+{
+  "name": "Auto Missed Call SMS Reply",
+  "description": "Android application that automatically replies to missed calls with a custom SMS message.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
